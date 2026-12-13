@@ -1,0 +1,1408 @@
+.brightloop-services-page .brightloop-service-catalog {
+    padding: 26px 0 70px;
+    background:
+        linear-gradient(120deg, rgba(244, 250, 255, 0.96), rgba(255, 255, 255, 0.98) 46%, rgba(241, 248, 255, 0.96)),
+        repeating-linear-gradient(135deg, rgba(21, 101, 239, 0.035) 0, rgba(21, 101, 239, 0.035) 1px, transparent 1px, transparent 42px);
+}
+
+.brightloop-services-page .brightloop-service-catalog .container {
+    max-width: 1320px;
+}
+
+.brightloop-services-page .service-map-shell {
+    position: relative;
+    min-height: 850px;
+    padding: 0;
+    border: 0;
+    border-radius: 0;
+    background: transparent;
+    box-shadow: none;
+    overflow: visible;
+}
+
+.brightloop-services-page .service-map-intro {
+    position: absolute;
+    top: 36px;
+    left: 0;
+    z-index: 3;
+    width: 360px;
+    padding: 0;
+}
+
+.brightloop-services-page .service-map-intro .service-eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 14px;
+    color: #1764ec;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 0.18em;
+    line-height: 1;
+    text-transform: uppercase;
+}
+
+.brightloop-services-page .service-map-intro .service-eyebrow:before {
+    width: 34px;
+    height: 2px;
+    background: linear-gradient(90deg, #1764ec, #10b8c7);
+}
+
+.brightloop-services-page .service-map-intro h2 {
+    max-width: 350px;
+    margin: 21px 0 0;
+    color: #071a3b;
+    font-size: 42px;
+    font-weight: 900;
+    line-height: 1.12;
+    letter-spacing: 0;
+}
+
+.brightloop-services-page .service-map-intro h2 span {
+    display: inline;
+    color: #1764ec;
+}
+
+.brightloop-services-page .service-map-intro p {
+    max-width: 330px;
+    margin: 16px 0 0;
+    color: #53698d;
+    font-size: 15px;
+    font-weight: 500;
+    line-height: 1.55;
+}
+
+.brightloop-services-page .service-map-grid {
+    position: absolute;
+    inset: 0;
+    display: block;
+    margin: 0;
+    min-height: 0;
+}
+
+.brightloop-services-page .service-map-grid:before,
+.brightloop-services-page .service-map-grid:after {
+    display: none;
+}
+
+.brightloop-services-page .service-map-card,
+.brightloop-services-page .service-map-core {
+    position: absolute;
+    z-index: 2;
+    padding: 16px;
+    border: 1px solid #dce8f6;
+    border-radius: 16px;
+    background: rgba(255, 255, 255, 0.95);
+    box-shadow: 0 18px 44px rgba(21, 45, 88, 0.08);
+}
+
+.brightloop-services-page .service-map-card-dev {
+    top: 0;
+    left: 425px;
+    width: 470px;
+    border: 2px solid rgba(23, 100, 236, 0.78);
+    box-shadow: 0 22px 56px rgba(23, 100, 236, 0.15);
+}
+
+.brightloop-services-page .service-map-card-cloud {
+    top: 315px;
+    left: 0;
+    width: 360px;
+}
+
+.brightloop-services-page .service-map-core {
+    top: 365px;
+    left: 390px;
+    width: 540px;
+    padding: 26px 30px 24px;
+    text-align: center;
+}
+
+.brightloop-services-page .service-map-card-ai {
+    top: 315px;
+    right: 0;
+    width: 360px;
+}
+
+.brightloop-services-page .service-map-card-growth {
+    top: 610px;
+    bottom: auto;
+    left: 165px;
+    width: 430px;
+    border-color: rgba(245, 157, 0, 0.28);
+}
+
+.brightloop-services-page .service-map-card-support {
+    right: 235px;
+    top: 610px;
+    bottom: auto;
+    width: 410px;
+}
+
+.brightloop-services-page .service-map-card-dev:after,
+.brightloop-services-page .service-map-core:before,
+.brightloop-services-page .service-map-core:after,
+.brightloop-services-page .service-map-card-growth:before,
+.brightloop-services-page .service-map-card-support:before {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    pointer-events: none;
+}
+
+.brightloop-services-page .service-map-card-dev:after {
+    left: 50%;
+    bottom: -122px;
+    height: 122px;
+    border-left: 3px dotted #1764ec;
+    transform: translateX(-50%);
+}
+
+.brightloop-services-page .service-map-core:before {
+    left: -86px;
+    top: 50%;
+    width: 86px;
+    border-top: 3px dotted #0aaeb6;
+}
+
+.brightloop-services-page .service-map-core:after {
+    right: -86px;
+    top: 50%;
+    width: 86px;
+    border-top: 3px dotted #7447f4;
+}
+
+.brightloop-services-page .service-map-card-growth:before {
+    left: 72%;
+    top: -78px;
+    height: 78px;
+    border-left: 3px dotted #f5a000;
+}
+
+.brightloop-services-page .service-map-card-support:before {
+    left: 22%;
+    top: -78px;
+    height: 78px;
+    border-left: 3px dotted #1764ec;
+}
+
+.brightloop-services-page .service-map-card-head {
+    display: grid;
+    grid-template-columns: 56px minmax(0, 1fr);
+    gap: 13px;
+    align-items: center;
+    margin: 0 0 12px;
+}
+
+.brightloop-services-page .service-map-card-head > i {
+    display: inline-flex;
+    width: 54px;
+    height: 54px;
+    align-items: center;
+    justify-content: center;
+    border-radius: 17px;
+    color: #fff;
+    background: linear-gradient(135deg, #1764ec, #1ea9ff);
+    font-size: 24px;
+    box-shadow: 0 12px 26px rgba(23, 100, 236, 0.18);
+}
+
+.brightloop-services-page .service-map-card-cloud .service-map-card-head > i {
+    background: linear-gradient(135deg, #0aaeb6, #16c6bd);
+}
+
+.brightloop-services-page .service-map-card-ai .service-map-card-head > i {
+    background: linear-gradient(135deg, #7447f4, #a261ff);
+}
+
+.brightloop-services-page .service-map-card-growth .service-map-card-head > i {
+    background: linear-gradient(135deg, #ff9f0a, #ffbd4a);
+}
+
+.brightloop-services-page .service-map-card-support .service-map-card-head > i {
+    background: linear-gradient(135deg, #1764ec, #2f86ff);
+}
+
+.brightloop-services-page .service-map-card h3,
+.brightloop-services-page .service-map-core h3 {
+    margin: 0;
+    color: #071a3b;
+    font-size: 19px;
+    font-weight: 900;
+    line-height: 1.18;
+    letter-spacing: 0;
+}
+
+.brightloop-services-page .service-map-card-head p,
+.brightloop-services-page .service-map-core p {
+    margin: 5px 0 0;
+    color: #53698d;
+    font-size: 12px;
+    font-weight: 600;
+    line-height: 1.42;
+}
+
+.brightloop-services-page .service-map-list {
+    display: grid;
+    gap: 8px;
+}
+
+.brightloop-services-page .service-map-list div {
+    display: grid;
+    grid-template-columns: 24px minmax(0, 1fr) 12px;
+    gap: 9px;
+    align-items: center;
+    min-height: 48px;
+    padding: 7px 9px;
+    border: 1px solid #dce8f6;
+    border-radius: 10px;
+    background: rgba(255, 255, 255, 0.88);
+    box-shadow: none;
+}
+
+.brightloop-services-page .service-map-list b {
+    display: inline-flex;
+    width: 18px;
+    height: 18px;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    color: #fff;
+    background: #1764ec;
+    font-size: 9px;
+}
+
+.brightloop-services-page .service-map-card-cloud .service-map-list b {
+    background: #0aaeb6;
+}
+
+.brightloop-services-page .service-map-card-ai .service-map-list b {
+    background: #7447f4;
+}
+
+.brightloop-services-page .service-map-card-growth .service-map-list b {
+    background: #ff9f0a;
+}
+
+.brightloop-services-page .service-map-list span {
+    position: relative;
+    display: block;
+    min-width: 0;
+    padding-left: 39px;
+}
+
+.brightloop-services-page .service-map-list span > i {
+    position: absolute;
+    top: 50%;
+    left: 0;
+    display: inline-flex;
+    width: 31px;
+    height: 31px;
+    align-items: center;
+    justify-content: center;
+    border-radius: 9px;
+    color: #1764ec;
+    background: #edf5ff;
+    font-size: 15px;
+    transform: translateY(-50%);
+}
+
+.brightloop-services-page .service-map-card-cloud .service-map-list span > i {
+    color: #0aaeb6;
+    background: #e8fbfa;
+}
+
+.brightloop-services-page .service-map-card-ai .service-map-list span > i {
+    color: #7447f4;
+    background: #f3efff;
+}
+
+.brightloop-services-page .service-map-card-growth .service-map-list span > i {
+    color: #ff9f0a;
+    background: #fff6e4;
+}
+
+.brightloop-services-page .service-map-list strong,
+.brightloop-services-page .service-map-list small {
+    display: block;
+    min-width: 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.brightloop-services-page .service-map-list strong {
+    color: #071a3b;
+    font-size: 12px;
+    font-weight: 900;
+    line-height: 1.2;
+}
+
+.brightloop-services-page .service-map-list small {
+    margin-top: 3px;
+    color: #53698d;
+    font-size: 10.5px;
+    font-weight: 600;
+    line-height: 1.2;
+}
+
+.brightloop-services-page .service-map-list em {
+    color: #7a8eaa;
+    font-size: 11px;
+}
+
+.brightloop-services-page .service-map-core-logo {
+    display: inline-flex;
+    width: 60px;
+    height: 34px;
+    align-items: center;
+    justify-content: center;
+    margin: 0 10px 0 0;
+    vertical-align: middle;
+}
+
+.brightloop-services-page .service-map-core-logo img {
+    display: none;
+}
+
+.brightloop-services-page .service-map-core-logo:before {
+    content: "\221E";
+    color: #1764ec;
+    font-size: 54px;
+    font-weight: 900;
+    line-height: 0.8;
+}
+
+.brightloop-services-page .service-map-core h3 {
+    display: inline-flex;
+    align-items: center;
+    vertical-align: middle;
+    font-size: 24px;
+}
+
+.brightloop-services-page .service-map-core p {
+    max-width: 390px;
+    margin: 10px auto 20px;
+    font-size: 14px;
+    line-height: 1.45;
+}
+
+.brightloop-services-page .service-core-flow {
+    display: grid;
+    grid-template-columns: 1fr 18px 1fr 18px 1fr 18px 1fr 18px 1fr;
+    align-items: center;
+    gap: 8px;
+    margin: 0;
+}
+
+.brightloop-services-page .service-core-flow > i {
+    color: #7d8faa;
+    font-size: 12px;
+}
+
+.brightloop-services-page .service-core-flow span {
+    display: grid;
+    justify-items: center;
+    gap: 7px;
+}
+
+.brightloop-services-page .service-core-flow span i {
+    display: inline-flex;
+    width: 42px;
+    height: 42px;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid #d7e7ff;
+    border-radius: 50%;
+    color: #1764ec;
+    background: #f4f8ff;
+    font-size: 18px;
+}
+
+.brightloop-services-page .service-core-flow span small {
+    color: #071a3b;
+    font-size: 10px;
+    font-weight: 800;
+    line-height: 1;
+}
+
+@media (max-width: 1199px) {
+    .brightloop-services-page .service-map-shell {
+        min-height: 0;
+    }
+
+    .brightloop-services-page .service-map-intro,
+    .brightloop-services-page .service-map-grid,
+    .brightloop-services-page .service-map-card,
+    .brightloop-services-page .service-map-core {
+        position: static;
+    }
+
+    .brightloop-services-page .service-map-intro {
+        width: auto;
+        max-width: 720px;
+        margin-bottom: 26px;
+    }
+
+    .brightloop-services-page .service-map-intro h2 {
+        max-width: 620px;
+        font-size: 36px;
+    }
+
+    .brightloop-services-page .service-map-grid {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 18px;
+    }
+
+    .brightloop-services-page .service-map-card-dev,
+    .brightloop-services-page .service-map-core,
+    .brightloop-services-page .service-map-card-cloud,
+    .brightloop-services-page .service-map-card-ai,
+    .brightloop-services-page .service-map-card-growth,
+    .brightloop-services-page .service-map-card-support {
+        width: auto;
+    }
+
+    .brightloop-services-page .service-map-card-dev:after,
+    .brightloop-services-page .service-map-core:before,
+    .brightloop-services-page .service-map-core:after,
+    .brightloop-services-page .service-map-card-growth:before,
+    .brightloop-services-page .service-map-card-support:before {
+        display: none;
+    }
+
+    .brightloop-services-page .service-map-card-dev,
+    .brightloop-services-page .service-map-core {
+        grid-column: 1 / -1;
+    }
+}
+
+@media (max-width: 767px) {
+    .brightloop-services-page .brightloop-service-catalog {
+        padding: 22px 0 44px;
+    }
+
+    .brightloop-services-page .service-map-intro h2 {
+        font-size: 31px;
+    }
+
+    .brightloop-services-page .service-map-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .brightloop-services-page .service-map-card,
+    .brightloop-services-page .service-map-core {
+        padding: 14px;
+    }
+
+    .brightloop-services-page .service-map-core h3 {
+        display: block;
+        font-size: 22px;
+    }
+
+    .brightloop-services-page .service-map-core-logo {
+        display: flex;
+        margin: 0 auto 8px;
+    }
+
+    .brightloop-services-page .service-core-flow {
+        grid-template-columns: repeat(5, 1fr);
+        gap: 8px;
+    }
+
+    .brightloop-services-page .service-core-flow > i {
+        display: none;
+    }
+}
+
+.brightloop-services-page .brightloop-service-final-cta {
+    padding: 0 0 86px;
+    background:
+        linear-gradient(120deg, rgba(244, 250, 255, 0.96), rgba(255, 255, 255, 0.98) 48%, rgba(241, 248, 255, 0.96)),
+        repeating-linear-gradient(135deg, rgba(21, 101, 239, 0.024) 0, rgba(21, 101, 239, 0.024) 1px, transparent 1px, transparent 42px);
+}
+
+.brightloop-services-page .brightloop-service-final-cta .container {
+    max-width: 1320px;
+}
+
+.brightloop-services-page .service-final-panel {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 440px 340px;
+    gap: 22px;
+    align-items: center;
+    padding: 34px;
+    border: 1px solid #dbe7f5;
+    border-radius: 24px;
+    background:
+        radial-gradient(circle at 78% 12%, rgba(18, 185, 197, 0.14), transparent 30%),
+        linear-gradient(135deg, #ffffff, #f5faff);
+    box-shadow: 0 24px 70px rgba(21, 45, 88, 0.09);
+}
+
+.brightloop-services-page .service-final-copy h2 {
+    max-width: 520px;
+    margin: 17px 0 0;
+    color: #071a3b;
+    font-size: 38px;
+    font-weight: 900;
+    line-height: 1.12;
+    letter-spacing: 0;
+}
+
+.brightloop-services-page .service-final-copy p {
+    max-width: 560px;
+    margin: 12px 0 0;
+    color: #53698d;
+    font-size: 15px;
+    font-weight: 600;
+    line-height: 1.55;
+}
+
+.brightloop-services-page .service-reply-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    min-height: 38px;
+    margin-top: 22px;
+    padding: 0 14px;
+    border: 1px solid #dbe7f5;
+    border-radius: 999px;
+    color: #071a3b;
+    background: #fff;
+    font-size: 13px;
+    font-weight: 900;
+    box-shadow: 0 12px 28px rgba(21, 45, 88, 0.06);
+}
+
+.brightloop-services-page .service-reply-badge i {
+    color: #12b9c5;
+}
+
+.brightloop-services-page .service-final-options {
+    display: grid;
+    gap: 12px;
+}
+
+.brightloop-services-page .service-final-options article {
+    display: grid;
+    grid-template-columns: 46px minmax(0, 1fr);
+    gap: 4px 13px;
+    align-items: center;
+    min-height: 82px;
+    padding: 15px;
+    border: 1px solid #dbe7f5;
+    border-radius: 16px;
+    background: rgba(255, 255, 255, 0.9);
+    box-shadow: 0 14px 34px rgba(21, 45, 88, 0.055);
+}
+
+.brightloop-services-page .service-final-options article.is-active {
+    border-color: rgba(23, 100, 236, 0.76);
+    background: linear-gradient(135deg, #f8fbff, #edf5ff);
+}
+
+.brightloop-services-page .service-final-options i {
+    grid-row: span 2;
+    display: inline-flex;
+    width: 44px;
+    height: 44px;
+    align-items: center;
+    justify-content: center;
+    border-radius: 14px;
+    color: #fff;
+    background: linear-gradient(135deg, #1764ec, #1ea9ff);
+    font-size: 18px;
+}
+
+.brightloop-services-page .service-final-options article:nth-child(2) i {
+    background: linear-gradient(135deg, #12b9c5, #8fd86f);
+}
+
+.brightloop-services-page .service-final-options article:nth-child(3) i {
+    background: linear-gradient(135deg, #ff9f0a, #d2ad35);
+}
+
+.brightloop-services-page .service-final-options strong {
+    color: #071a3b;
+    font-size: 16px;
+    font-weight: 900;
+    line-height: 1.2;
+}
+
+.brightloop-services-page .service-final-options span {
+    color: #53698d;
+    font-size: 12.5px;
+    font-weight: 600;
+    line-height: 1.35;
+}
+
+.brightloop-services-page .service-final-action {
+    padding: 22px;
+    border: 1px solid #cfe0f5;
+    border-radius: 20px;
+    background: rgba(255, 255, 255, 0.94);
+    box-shadow: 0 18px 48px rgba(21, 45, 88, 0.08);
+}
+
+.brightloop-services-page .service-final-checks {
+    display: grid;
+    gap: 9px;
+    margin-bottom: 18px;
+}
+
+.brightloop-services-page .service-final-checks span {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    min-height: 34px;
+    color: #071a3b;
+    font-size: 13px;
+    font-weight: 900;
+}
+
+.brightloop-services-page .service-final-checks i {
+    display: inline-flex;
+    width: 22px;
+    height: 22px;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    color: #fff;
+    background: #1764ec;
+    font-size: 10px;
+}
+
+.brightloop-services-page .service-final-primary,
+.brightloop-services-page .service-final-secondary {
+    display: inline-flex;
+    width: 100%;
+    min-height: 52px;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    border-radius: 14px;
+    font-size: 15px;
+    font-weight: 900;
+}
+
+.brightloop-services-page .service-final-primary {
+    color: #fff;
+    background: linear-gradient(135deg, #1764ec, #12b9c5 68%, #d2ad35);
+}
+
+.brightloop-services-page .service-final-primary:hover {
+    color: #fff;
+}
+
+.brightloop-services-page .service-final-secondary {
+    margin-top: 10px;
+    color: #1764ec;
+    border: 1px solid rgba(23, 100, 236, 0.45);
+    background: #fff;
+}
+
+.brightloop-services-page .service-final-contact {
+    display: grid;
+    gap: 9px;
+    margin-top: 18px;
+    padding-top: 16px;
+    border-top: 1px solid #dbe7f5;
+}
+
+.brightloop-services-page .service-final-contact span {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    color: #53698d;
+    font-size: 12.5px;
+    font-weight: 800;
+}
+
+.brightloop-services-page .service-final-contact i {
+    color: #12b9c5;
+}
+
+@media (max-width: 1199px) {
+    .brightloop-services-page .service-final-panel {
+        grid-template-columns: 1fr;
+    }
+
+    .brightloop-services-page .service-final-action {
+        max-width: 520px;
+    }
+}
+
+@media (max-width: 767px) {
+    .brightloop-services-page .brightloop-service-final-cta {
+        padding-bottom: 54px;
+    }
+
+    .brightloop-services-page .service-final-panel {
+        padding: 20px;
+        border-radius: 18px;
+    }
+
+    .brightloop-services-page .service-final-copy h2 {
+        font-size: 30px;
+    }
+}
+
+.brightloop-services-page .brightloop-project-standards {
+    padding: 0 0 90px;
+    background:
+        linear-gradient(120deg, rgba(244, 250, 255, 0.96), rgba(255, 255, 255, 0.98) 46%, rgba(241, 248, 255, 0.96)),
+        repeating-linear-gradient(135deg, rgba(21, 101, 239, 0.024) 0, rgba(21, 101, 239, 0.024) 1px, transparent 1px, transparent 42px);
+}
+
+.brightloop-services-page .brightloop-project-standards .container {
+    max-width: 1320px;
+}
+
+.brightloop-services-page .project-standards-panel {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 390px;
+    gap: 28px;
+    padding: 34px;
+    border: 1px solid #dbe7f5;
+    border-radius: 24px;
+    background: rgba(255, 255, 255, 0.94);
+    box-shadow: 0 24px 70px rgba(21, 45, 88, 0.09);
+}
+
+.brightloop-services-page .project-standards-copy h2 {
+    max-width: 620px;
+    margin: 17px 0 0;
+    color: #071a3b;
+    font-size: 38px;
+    font-weight: 900;
+    line-height: 1.12;
+    letter-spacing: 0;
+}
+
+.brightloop-services-page .project-standards-copy > p {
+    max-width: 660px;
+    margin: 12px 0 0;
+    color: #53698d;
+    font-size: 15px;
+    font-weight: 500;
+    line-height: 1.55;
+}
+
+.brightloop-services-page .standards-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 14px;
+    margin-top: 26px;
+}
+
+.brightloop-services-page .standards-grid article {
+    position: relative;
+    min-height: 162px;
+    padding: 18px;
+    overflow: hidden;
+    border: 1px solid #dbe7f5;
+    border-radius: 16px;
+    background: #fff;
+    box-shadow: 0 14px 36px rgba(21, 45, 88, 0.055);
+}
+
+.brightloop-services-page .standards-grid article:after {
+    content: "";
+    position: absolute;
+    left: 18px;
+    right: 18px;
+    bottom: 0;
+    height: 3px;
+    border-radius: 999px 999px 0 0;
+    background: linear-gradient(90deg, #1764ec, #12b9c5);
+}
+
+.brightloop-services-page .standards-grid article:nth-child(2):after,
+.brightloop-services-page .standards-grid article:nth-child(5):after {
+    background: linear-gradient(90deg, #12b9c5, #8fd86f);
+}
+
+.brightloop-services-page .standards-grid article:nth-child(3):after,
+.brightloop-services-page .standards-grid article:nth-child(6):after {
+    background: linear-gradient(90deg, #ff9f0a, #7447f4);
+}
+
+.brightloop-services-page .standards-grid i {
+    display: inline-flex;
+    width: 44px;
+    height: 44px;
+    align-items: center;
+    justify-content: center;
+    border-radius: 14px;
+    color: #1764ec;
+    background: #edf5ff;
+    font-size: 19px;
+}
+
+.brightloop-services-page .standards-grid article:nth-child(2) i,
+.brightloop-services-page .standards-grid article:nth-child(5) i {
+    color: #0aaeb6;
+    background: #e8fbfa;
+}
+
+.brightloop-services-page .standards-grid article:nth-child(3) i,
+.brightloop-services-page .standards-grid article:nth-child(6) i {
+    color: #ff9f0a;
+    background: #fff6e4;
+}
+
+.brightloop-services-page .standards-grid h3 {
+    margin: 14px 0 0;
+    color: #071a3b;
+    font-size: 17px;
+    font-weight: 900;
+    line-height: 1.2;
+}
+
+.brightloop-services-page .standards-grid p {
+    margin: 8px 0 0;
+    color: #53698d;
+    font-size: 12.5px;
+    font-weight: 600;
+    line-height: 1.45;
+}
+
+.brightloop-services-page .delivery-checklist-panel {
+    padding: 24px;
+    border: 1px solid #cfe0f5;
+    border-radius: 20px;
+    background: linear-gradient(145deg, #ffffff, #f3f9ff);
+    box-shadow: 0 18px 48px rgba(21, 45, 88, 0.08);
+}
+
+.brightloop-services-page .delivery-checklist-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 14px;
+    margin-bottom: 18px;
+}
+
+.brightloop-services-page .delivery-checklist-head span {
+    color: #071a3b;
+    font-size: 21px;
+    font-weight: 900;
+    line-height: 1.15;
+}
+
+.brightloop-services-page .delivery-checklist-head strong {
+    display: inline-flex;
+    align-items: center;
+    min-height: 30px;
+    padding: 0 11px;
+    border-radius: 999px;
+    color: #1764ec;
+    background: #edf5ff;
+    font-size: 12px;
+    font-weight: 900;
+}
+
+.brightloop-services-page .delivery-checklist {
+    display: grid;
+    gap: 10px;
+}
+
+.brightloop-services-page .delivery-checklist div {
+    display: grid;
+    grid-template-columns: 28px minmax(0, 1fr) auto;
+    gap: 10px;
+    align-items: center;
+    min-height: 48px;
+    padding: 0 12px;
+    border: 1px solid #dbe7f5;
+    border-radius: 13px;
+    background: #fff;
+}
+
+.brightloop-services-page .delivery-checklist i {
+    display: inline-flex;
+    width: 25px;
+    height: 25px;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    color: #fff;
+    background: #1764ec;
+    font-size: 11px;
+}
+
+.brightloop-services-page .delivery-checklist span {
+    color: #071a3b;
+    font-size: 13px;
+    font-weight: 900;
+}
+
+.brightloop-services-page .delivery-checklist em {
+    display: inline-flex;
+    min-height: 24px;
+    align-items: center;
+    padding: 0 9px;
+    border-radius: 999px;
+    color: #0a9fa8;
+    background: #e8fbfa;
+    font-size: 10px;
+    font-style: normal;
+    font-weight: 900;
+}
+
+.brightloop-services-page .delivery-preview-strip {
+    position: relative;
+    margin-top: 18px;
+    overflow: hidden;
+    border: 1px solid #dbe7f5;
+    border-radius: 16px;
+    background: #f8fbff;
+}
+
+.brightloop-services-page .delivery-preview-strip img {
+    display: block;
+    width: 100%;
+    height: 145px;
+    object-fit: cover;
+}
+
+.brightloop-services-page .delivery-preview-strip:after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(180deg, transparent 32%, rgba(7, 26, 59, 0.58));
+    pointer-events: none;
+}
+
+.brightloop-services-page .delivery-preview-strip div {
+    position: absolute;
+    z-index: 2;
+    right: 12px;
+    bottom: 12px;
+    left: 12px;
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.brightloop-services-page .delivery-preview-strip span {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    min-height: 31px;
+    padding: 0 10px;
+    border-radius: 999px;
+    color: #071a3b;
+    background: rgba(255, 255, 255, 0.92);
+    font-size: 11px;
+    font-weight: 900;
+}
+
+.brightloop-services-page .delivery-preview-strip i {
+    color: #1764ec;
+}
+
+@media (max-width: 1199px) {
+    .brightloop-services-page .project-standards-panel {
+        grid-template-columns: 1fr;
+    }
+
+    .brightloop-services-page .delivery-checklist-panel {
+        max-width: 620px;
+    }
+}
+
+@media (max-width: 991px) {
+    .brightloop-services-page .standards-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 767px) {
+    .brightloop-services-page .brightloop-project-standards {
+        padding-bottom: 54px;
+    }
+
+    .brightloop-services-page .project-standards-panel {
+        padding: 20px;
+        border-radius: 18px;
+    }
+
+    .brightloop-services-page .project-standards-copy h2 {
+        font-size: 30px;
+    }
+
+    .brightloop-services-page .standards-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+.brightloop-services-page .brightloop-service-paths {
+    padding: 0 0 86px;
+    background:
+        linear-gradient(120deg, rgba(244, 250, 255, 0.96), rgba(255, 255, 255, 0.98) 48%, rgba(241, 248, 255, 0.96)),
+        repeating-linear-gradient(135deg, rgba(21, 101, 239, 0.026) 0, rgba(21, 101, 239, 0.026) 1px, transparent 1px, transparent 42px);
+}
+
+.brightloop-services-page .brightloop-service-paths .container {
+    max-width: 1320px;
+}
+
+.brightloop-services-page .service-paths-panel {
+    padding: 34px;
+    border: 1px solid #dbe7f5;
+    border-radius: 24px;
+    background: rgba(255, 255, 255, 0.94);
+    box-shadow: 0 24px 70px rgba(21, 45, 88, 0.09);
+}
+
+.brightloop-services-page .service-paths-head {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 24px;
+    align-items: end;
+    margin-bottom: 26px;
+}
+
+.brightloop-services-page .service-paths-head h2 {
+    max-width: 560px;
+    margin: 17px 0 0;
+    color: #071a3b;
+    font-size: 38px;
+    font-weight: 900;
+    line-height: 1.12;
+    letter-spacing: 0;
+}
+
+.brightloop-services-page .service-paths-head p {
+    max-width: 600px;
+    margin: 12px 0 0;
+    color: #53698d;
+    font-size: 15px;
+    font-weight: 500;
+    line-height: 1.55;
+}
+
+.brightloop-services-page .service-paths-pills {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+}
+
+.brightloop-services-page .service-paths-pills span {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    min-height: 38px;
+    padding: 0 14px;
+    border: 1px solid #dbe7f5;
+    border-radius: 999px;
+    color: #071a3b;
+    background: #f8fbff;
+    font-size: 13px;
+    font-weight: 800;
+}
+
+.brightloop-services-page .service-paths-pills i {
+    color: #12b9c5;
+}
+
+.brightloop-services-page .service-paths-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 420px;
+    gap: 24px;
+    align-items: stretch;
+}
+
+.brightloop-services-page .service-path-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+}
+
+.brightloop-services-page .service-path-card {
+    display: grid;
+    grid-template-columns: 58px minmax(0, 1fr);
+    gap: 8px 15px;
+    align-content: start;
+    min-height: 205px;
+    padding: 20px;
+    border: 1px solid #dbe7f5;
+    border-radius: 18px;
+    background: #fff;
+    text-align: left;
+    box-shadow: 0 16px 42px rgba(21, 45, 88, 0.06);
+    transition: transform 180ms ease, border-color 180ms ease, box-shadow 180ms ease, background 180ms ease;
+}
+
+.brightloop-services-page .service-path-card:hover,
+.brightloop-services-page .service-path-card.is-active {
+    border-color: rgba(23, 100, 236, 0.75);
+    background: linear-gradient(135deg, #f8fbff, #eef6ff);
+    box-shadow: 0 20px 54px rgba(23, 100, 236, 0.14);
+    transform: translateY(-2px);
+}
+
+.brightloop-services-page .service-path-card > i {
+    grid-row: span 2;
+    display: inline-flex;
+    width: 54px;
+    height: 54px;
+    align-items: center;
+    justify-content: center;
+    border-radius: 16px;
+    color: #fff;
+    background: linear-gradient(135deg, #1764ec, #1ea9ff);
+    font-size: 22px;
+}
+
+.brightloop-services-page .service-path-card-teal > i {
+    background: linear-gradient(135deg, #0aaeb6, #19c8bf);
+}
+
+.brightloop-services-page .service-path-card-purple > i {
+    background: linear-gradient(135deg, #7447f4, #a261ff);
+}
+
+.brightloop-services-page .service-path-card-orange > i {
+    background: linear-gradient(135deg, #ff9f0a, #ffbd4a);
+}
+
+.brightloop-services-page .service-path-card strong {
+    color: #071a3b;
+    font-size: 18px;
+    font-weight: 900;
+    line-height: 1.2;
+}
+
+.brightloop-services-page .service-path-card span {
+    color: #53698d;
+    font-size: 13px;
+    font-weight: 600;
+    line-height: 1.45;
+}
+
+.brightloop-services-page .service-path-card em {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 25px;
+    padding: 0 10px;
+    border-radius: 999px;
+    color: #1764ec;
+    background: #edf5ff;
+    font-size: 11px;
+    font-style: normal;
+    font-weight: 900;
+}
+
+.brightloop-services-page .service-path-card-teal em {
+    color: #0a9fa8;
+    background: #e8fbfa;
+}
+
+.brightloop-services-page .service-path-card-purple em {
+    color: #7447f4;
+    background: #f3efff;
+}
+
+.brightloop-services-page .service-path-card-orange em {
+    color: #e38600;
+    background: #fff6e4;
+}
+
+.brightloop-services-page .service-path-recommendation {
+    padding: 24px;
+    border: 1px solid #cfe0f5;
+    border-radius: 20px;
+    background: linear-gradient(145deg, #ffffff, #f3f9ff);
+    box-shadow: 0 18px 48px rgba(21, 45, 88, 0.08);
+    transition: opacity 160ms ease, transform 160ms ease;
+}
+
+.brightloop-services-page .service-path-recommendation.is-switching {
+    opacity: 0.55;
+    transform: translateY(4px);
+}
+
+.brightloop-services-page .path-panel-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    color: #1764ec;
+    font-size: 12px;
+    font-weight: 900;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+}
+
+.brightloop-services-page .path-panel-top i {
+    display: inline-flex;
+    width: 34px;
+    height: 34px;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    color: #fff;
+    background: linear-gradient(135deg, #1764ec, #12b9c5);
+}
+
+.brightloop-services-page .service-path-recommendation h3 {
+    margin: 18px 0 0;
+    color: #071a3b;
+    font-size: 28px;
+    font-weight: 900;
+    line-height: 1.15;
+}
+
+.brightloop-services-page .service-path-recommendation p {
+    margin: 12px 0 0;
+    color: #53698d;
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 1.55;
+}
+
+.brightloop-services-page .path-visual {
+    position: relative;
+    min-height: 188px;
+    margin: 20px 0;
+    overflow: hidden;
+    border: 1px solid #dbe7f5;
+    border-radius: 18px;
+    background: #f8fbff;
+}
+
+.brightloop-services-page .path-visual div,
+.brightloop-services-page .path-visual img {
+    width: 100%;
+    height: 188px;
+}
+
+.brightloop-services-page .path-visual img {
+    display: block;
+    object-fit: cover;
+}
+
+.brightloop-services-page .path-visual:after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(180deg, transparent 38%, rgba(7, 26, 59, 0.56));
+    pointer-events: none;
+}
+
+.brightloop-services-page .path-visual span {
+    position: absolute;
+    z-index: 2;
+    bottom: 14px;
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    min-height: 34px;
+    padding: 0 12px;
+    border-radius: 999px;
+    color: #071a3b;
+    background: rgba(255, 255, 255, 0.92);
+    font-size: 12px;
+    font-weight: 900;
+}
+
+.brightloop-services-page .path-visual span:nth-of-type(1) {
+    left: 14px;
+}
+
+.brightloop-services-page .path-visual span:nth-of-type(2) {
+    right: 14px;
+}
+
+.brightloop-services-page .path-visual span i {
+    color: #1764ec;
+}
+
+.brightloop-services-page .path-checklist {
+    display: grid;
+    gap: 10px;
+}
+
+.brightloop-services-page .path-checklist span {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    min-height: 42px;
+    padding: 0 12px;
+    border: 1px solid #dbe7f5;
+    border-radius: 12px;
+    color: #071a3b;
+    background: #fff;
+    font-size: 13px;
+    font-weight: 800;
+}
+
+.brightloop-services-page .path-checklist i {
+    display: inline-flex;
+    width: 22px;
+    height: 22px;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    color: #fff;
+    background: #1764ec;
+    font-size: 11px;
+}
+
+.brightloop-services-page .path-cta {
+    display: inline-flex;
+    width: 100%;
+    min-height: 54px;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 18px;
+    border-radius: 14px;
+    color: #fff;
+    background: linear-gradient(135deg, #1764ec, #12b9c5 70%, #d2ad35);
+    font-size: 15px;
+    font-weight: 900;
+}
+
+.brightloop-services-page .path-cta:hover {
+    color: #fff;
+}
+
+@media (max-width: 1199px) {
+    .brightloop-services-page .service-paths-layout,
+    .brightloop-services-page .service-paths-head {
+        grid-template-columns: 1fr;
+    }
+
+    .brightloop-services-page .service-paths-pills {
+        justify-content: flex-start;
+    }
+}
+
+@media (max-width: 767px) {
+    .brightloop-services-page .brightloop-service-paths {
+        padding-bottom: 50px;
+    }
+
+    .brightloop-services-page .service-paths-panel {
+        padding: 20px;
+        border-radius: 18px;
+    }
+
+    .brightloop-services-page .service-paths-head h2 {
+        font-size: 30px;
+    }
+
+    .brightloop-services-page .service-path-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .brightloop-services-page .service-path-card {
+        min-height: 0;
+    }
+}

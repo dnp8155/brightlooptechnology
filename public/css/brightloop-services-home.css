@@ -1,0 +1,425 @@
+.brightloop-home-services {
+  position: relative;
+  padding: 96px 0;
+  background: #eef6ff;
+  overflow: hidden;
+}
+
+.brightloop-services-shell {
+  padding: 44px;
+  border: 1px solid rgba(21, 32, 58, 0.1);
+  border-radius: 24px;
+  background:
+    linear-gradient(115deg, rgba(255, 255, 255, 0.98), rgba(245, 250, 255, 0.92)),
+    repeating-linear-gradient(132deg, rgba(23, 100, 236, 0.06) 0 1px, transparent 1px 80px);
+  box-shadow: 0 28px 80px rgba(23, 46, 90, 0.1);
+}
+
+.brightloop-services-head {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(280px, 360px);
+  align-items: end;
+  gap: 36px;
+  margin-bottom: 32px;
+}
+
+.brightloop-services-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 14px;
+  color: #1764ec;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 3px;
+  line-height: 1.4;
+  text-transform: uppercase;
+}
+
+.brightloop-services-eyebrow:before {
+  content: "";
+  width: 36px;
+  height: 2px;
+  background: linear-gradient(90deg, #1764ec, #11aeba);
+}
+
+.brightloop-services-head h2 {
+  max-width: 720px;
+  margin: 0;
+  color: #15203a;
+  font-size: clamp(38px, 4.3vw, 56px);
+  font-weight: 800;
+  letter-spacing: 0;
+  line-height: 1.03;
+}
+
+.brightloop-services-head p {
+  margin: 0;
+  color: #66738a;
+  font-size: 16px;
+  line-height: 1.65;
+}
+
+.brightloop-services-layout {
+  display: grid;
+  grid-template-columns: 300px minmax(0, 1fr);
+  align-items: stretch;
+  gap: 26px;
+}
+
+.brightloop-service-rail {
+  display: grid;
+  gap: 10px;
+}
+
+.brightloop-service-rail .rail-item {
+  display: grid;
+  grid-template-columns: 42px 1fr;
+  align-items: center;
+  width: 100%;
+  min-height: 66px;
+  padding: 13px;
+  color: #15203a;
+  border: 1px solid rgba(21, 32, 58, 0.1);
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.72);
+  cursor: pointer;
+  font-family: inherit;
+  text-align: left;
+  text-decoration: none;
+  transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.brightloop-service-rail .rail-item:hover,
+.brightloop-service-rail .rail-item.active {
+  transform: translateY(-1px);
+  border-color: rgba(23, 100, 236, 0.28);
+  background: linear-gradient(120deg, rgba(23, 100, 236, 0.1), rgba(17, 174, 186, 0.08));
+  box-shadow: 0 18px 40px rgba(23, 100, 236, 0.11);
+}
+
+.brightloop-service-rail .rail-item:focus,
+.service-strip:focus,
+.service-feature-link:focus {
+  outline: 2px solid rgba(23, 100, 236, 0.45);
+  outline-offset: 3px;
+}
+
+.brightloop-service-rail .rail-item span {
+  color: #8b96a8;
+  font-size: 15px;
+  font-weight: 800;
+}
+
+.brightloop-service-rail .rail-item strong {
+  color: #15203a;
+  font-size: 15px;
+  font-weight: 800;
+  line-height: 1.2;
+}
+
+.brightloop-service-feature {
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(320px, 0.95fr);
+  gap: 28px;
+  padding: 24px;
+  border: 1px solid rgba(23, 100, 236, 0.12);
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.78);
+  box-shadow: 0 20px 58px rgba(21, 32, 58, 0.08);
+}
+
+.brightloop-service-feature .feature-copy {
+  padding-top: 8px;
+}
+
+.brightloop-service-feature h3 {
+  max-width: 470px;
+  margin: 0;
+  color: #15203a;
+  font-size: clamp(34px, 3.3vw, 44px);
+  font-weight: 800;
+  letter-spacing: 0;
+  line-height: 1.08;
+}
+
+.brightloop-service-feature p {
+  max-width: 500px;
+  margin: 18px 0 0;
+  color: #66738a;
+  font-size: 16px;
+  line-height: 1.65;
+}
+
+.brightloop-service-feature .service-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 22px;
+}
+
+.brightloop-service-feature .service-tags span {
+  display: inline-flex;
+  align-items: center;
+  min-height: 34px;
+  padding: 0 12px;
+  color: #24529f;
+  border-radius: 999px;
+  background: #f0f6ff;
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.service-feature-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: 50px;
+  margin-top: 28px;
+  padding: 0 20px;
+  color: #fff;
+  border-radius: 9px;
+  border: 0;
+  background: linear-gradient(120deg, #1764ec, #11aeba 78%, #c29337);
+  box-shadow: 0 18px 36px rgba(23, 100, 236, 0.22);
+  font-size: 15px;
+  font-weight: 800;
+  font-family: inherit;
+  cursor: pointer;
+  line-height: 1;
+  text-decoration: none;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.service-feature-link:hover {
+  color: #fff;
+  transform: translateY(-2px);
+  box-shadow: 0 22px 44px rgba(23, 100, 236, 0.28);
+}
+
+.service-photo-grid {
+  display: grid;
+  grid-template-columns: 1fr 0.72fr;
+  grid-template-rows: 1fr 1fr;
+  gap: 12px;
+  min-height: 350px;
+}
+
+.service-photo-card {
+  position: relative;
+  overflow: hidden;
+  border-radius: 14px;
+  background: #dce8f5;
+  box-shadow: 0 18px 36px rgba(21, 32, 58, 0.1);
+}
+
+.service-photo-card.main {
+  grid-row: span 2;
+}
+
+.service-photo-card img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.service-metric {
+  position: absolute;
+  left: 14px;
+  bottom: 14px;
+  padding: 12px 14px;
+  border: 1px solid rgba(255, 255, 255, 0.62);
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.86);
+  box-shadow: 0 14px 32px rgba(21, 32, 58, 0.12);
+  -webkit-backdrop-filter: blur(12px);
+  backdrop-filter: blur(12px);
+}
+
+.service-metric strong {
+  display: block;
+  color: #15203a;
+  font-size: 22px;
+  font-weight: 800;
+  line-height: 1;
+}
+
+.service-metric small {
+  display: block;
+  margin-top: 5px;
+  color: #66738a;
+  font-size: 12px;
+  font-weight: 800;
+  line-height: 1.2;
+}
+
+.service-summary-strips {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+  margin-top: 18px;
+}
+
+.service-strip {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  min-width: 0;
+  padding: 13px;
+  color: #15203a;
+  border: 1px solid rgba(21, 32, 58, 0.1);
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.78);
+  cursor: pointer;
+  font-family: inherit;
+  text-align: left;
+  text-decoration: none;
+  transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.service-strip:hover,
+.service-strip.active {
+  color: #15203a;
+  transform: translateY(-2px);
+  border-color: rgba(23, 100, 236, 0.22);
+  background: rgba(240, 246, 255, 0.92);
+}
+
+.service-strip img {
+  width: 54px;
+  height: 54px;
+  flex: 0 0 54px;
+  border-radius: 10px;
+  object-fit: cover;
+  object-position: center;
+}
+
+.service-strip strong,
+.service-strip small {
+  display: block;
+}
+
+.service-strip strong {
+  color: #15203a;
+  font-size: 14px;
+  font-weight: 800;
+  line-height: 1.2;
+}
+
+.service-strip small {
+  margin-top: 5px;
+  color: #66738a;
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 1.25;
+}
+
+@media (max-width: 1199px) {
+  .brightloop-services-shell {
+    padding: 34px;
+  }
+
+  .brightloop-services-layout {
+    grid-template-columns: 270px minmax(0, 1fr);
+  }
+
+  .brightloop-service-feature {
+    grid-template-columns: 1fr;
+  }
+
+  .service-photo-grid {
+    min-height: 380px;
+  }
+}
+
+@media (max-width: 991px) {
+  .brightloop-home-services {
+    padding: 72px 0;
+  }
+
+  .brightloop-services-head,
+  .brightloop-services-layout,
+  .service-summary-strips {
+    grid-template-columns: 1fr;
+  }
+
+  .brightloop-services-head {
+    gap: 18px;
+  }
+
+  .brightloop-service-rail {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 767px) {
+  .brightloop-home-services {
+    padding: 58px 0;
+  }
+
+  .brightloop-services-shell {
+    padding: 20px;
+    border-radius: 18px;
+  }
+
+  .brightloop-services-head h2 {
+    font-size: 36px;
+  }
+
+  .brightloop-service-rail {
+    grid-template-columns: 1fr;
+  }
+
+  .brightloop-service-feature {
+    padding: 16px;
+    border-radius: 14px;
+  }
+
+  .brightloop-service-feature h3 {
+    font-size: 32px;
+  }
+
+  .service-photo-grid {
+    grid-template-columns: 1fr 1fr;
+    min-height: 380px;
+  }
+
+  .service-photo-card.main {
+    grid-column: span 2;
+    grid-row: auto;
+  }
+}
+
+@media (max-width: 430px) {
+  .brightloop-services-shell {
+    padding: 14px;
+  }
+
+  .brightloop-services-eyebrow {
+    letter-spacing: 2px;
+  }
+
+  .brightloop-services-head h2,
+  .brightloop-service-feature h3 {
+    font-size: 30px;
+  }
+
+  .service-photo-grid {
+    grid-template-columns: 1fr;
+    min-height: 0;
+  }
+
+  .service-photo-card,
+  .service-photo-card.main {
+    min-height: 210px;
+    grid-column: auto;
+  }
+
+  .service-feature-link {
+    width: 100%;
+  }
+}

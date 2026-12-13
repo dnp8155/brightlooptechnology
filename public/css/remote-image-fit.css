@@ -1,0 +1,75 @@
+img.remote-content-image {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.te-info-card.style-2 .image,
+.te-portfolio-card .image,
+.te-team-card .image,
+.te-post-card .image {
+  overflow: hidden;
+}
+
+.te-info-card.style-2 .image {
+  aspect-ratio: 4 / 3;
+}
+
+.te-info-card.style-2 .image img.remote-content-image,
+.te-portfolio-card .image img.remote-content-image,
+.te-team-card .image img.remote-content-image,
+.te-post-card .image img.remote-content-image {
+  height: 100%;
+}
+
+.te-portfolio-card .image {
+  aspect-ratio: 1 / 1;
+}
+
+.te-team-card .image {
+  aspect-ratio: 3 / 4;
+}
+
+.te-about-image-card .te-main-img-wrapper .te-main-img-inner > img.remote-content-image {
+  width: min(100%, 520px);
+  aspect-ratio: 4 / 5;
+  height: auto;
+}
+
+.te-about-image-card.style-2 .te-main-img-wrapper .te-main-img-inner .te-another-image .te-another-image-inner {
+  width: min(360px, 38vw);
+  max-width: 100%;
+}
+
+.te-about-image-card.style-2 .te-main-img-wrapper .te-main-img-inner .te-another-image .te-another-image-inner img.remote-content-image {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  height: auto;
+}
+
+.te-blog-details-wrapper .te-post-item img.remote-content-image,
+.project-details-overview img.remote-content-image,
+.te-service-details-wrapper img.remote-content-image,
+.team-details img.remote-content-image {
+  max-height: 520px;
+}
+
+.te-testimonial-card-two .te-content-wrapper .te-user-meta .image img.remote-content-image {
+  width: 100%;
+  height: 100%;
+  max-height: none;
+  border-radius: 50%;
+}
+
+.project-details-overview .list-wrapper > .image {
+  max-width: 100%;
+}
+
+.project-details-overview .list-wrapper .user-card .image img.remote-content-image {
+  width: 100%;
+  height: 100%;
+  max-height: none;
+  border-radius: 100px;
+}

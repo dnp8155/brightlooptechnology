@@ -1,0 +1,32 @@
+/* Crisp hover micro-interactions for Lucide & FontAwesome icons */
+i[class*="fa-"],
+svg.lucide {
+  transition: transform 0.22s cubic-bezier(0.22, 1, 0.36, 1), color 0.2s ease;
+}
+
+a:hover i.fa-arrow-right,
+button:hover i.fa-arrow-right,
+a:hover svg.lucide-arrow-right,
+button:hover svg.lucide-arrow-right {
+  transform: translateX(4px);
+}
+
+a:hover i.fa-arrow-left,
+button:hover i.fa-arrow-left,
+a:hover svg.lucide-arrow-left,
+button:hover svg.lucide-arrow-left {
+  transform: translateX(-4px);
+}
+
+a:hover i[class*="fa-brands"],
+.social a:hover i[class*="fa-"],
+.social a:hover svg.lucide {
+  transform: translateY(-2px) scale(1.1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  i[class*="fa-"],
+  svg.lucide {
+    transition: none !important;
+  }
+}

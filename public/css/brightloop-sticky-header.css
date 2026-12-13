@@ -1,0 +1,248 @@
+.header-area.style-2 {
+    position: sticky;
+    top: 0;
+    z-index: 900;
+}
+
+.header-area.style-2 .te-header-menu-area {
+    position: relative !important;
+    top: 0 !important;
+    background: transparent !important;
+    transition: padding-top 0.24s ease, transform 0.24s ease;
+}
+
+.header-area.style-2 .te-header-menu-area.te-sticky_menu {
+    position: static !important;
+    left: auto !important;
+    right: auto !important;
+    top: auto !important;
+    box-shadow: none !important;
+    background: transparent !important;
+}
+
+body.brightloop-header-stuck .header-area.style-2 .te-header-menu-area .menu-wrapper {
+    border-color: rgba(219, 229, 222, 0.92);
+    background: rgba(255, 255, 255, 0.96) !important;
+    box-shadow: 0 18px 52px rgba(7, 27, 49, 0.16) !important;
+}
+
+@media (min-width: 992px) {
+    .header-area.style-2 .te-header-menu-area .menu-wrapper {
+        display: grid !important;
+        grid-template-columns: minmax(220px, 1fr) auto minmax(220px, 1fr);
+        align-items: center;
+    }
+
+    .header-area.style-2 .menu-wrapper > .col-xl-3 {
+        grid-column: 1;
+        width: auto;
+        max-width: none;
+        flex: none;
+    }
+
+    .header-area.style-2 .menu-wrapper > .col-xl-9 {
+        display: contents !important;
+        width: auto;
+        max-width: none;
+        flex: none;
+    }
+
+    .header-area.style-2 .te-menu {
+        grid-column: 2;
+        justify-self: center;
+    }
+
+    .header-area.style-2 .te-header-btn {
+        grid-column: 3;
+        justify-self: end;
+    }
+}
+
+/* Keep inner pages close to the navbar without changing navbar height. */
+.page-header,
+.te-page-heading {
+    display: none !important;
+    min-height: 0 !important;
+    height: 0 !important;
+    padding: 0 !important;
+    margin: 0 !important;
+}
+
+.brightloop-services-page .brightloop-service-intro,
+.about-us-area.style-1,
+.project-page-wrapper,
+.blog-area,
+.team-page-wrapper,
+.team-member-page,
+.service-details-page,
+.project-details-page,
+.blog-details-page,
+.faq-page-wrapper,
+.contact-form-area {
+    padding-top: 42px !important;
+}
+
+.brightloop-contact-hero {
+    padding-top: 38px !important;
+}
+
+.bright-project-hero {
+    padding-top: 54px !important;
+    padding-bottom: 18px !important;
+}
+
+.brightloop-hero {
+    padding-top: 52px !important;
+    padding-bottom: 44px !important;
+}
+
+.brightloop-hero-grid {
+    align-items: start !important;
+}
+
+.brightloop-about-section,
+.brightloop-home-services,
+.brightloop-work-section,
+.brightloop-faq-section,
+.brightloop-testimonials-section,
+.brightloop-proof-section {
+    padding-top: 48px !important;
+    padding-bottom: 48px !important;
+}
+
+.brightloop-cta-section,
+.brightloop-insights-section,
+.brightloop-team-section,
+.brightloop-service-map,
+.brightloop-project-showcase,
+.brightloop-contact-methods,
+.brightloop-about-capabilities,
+.brightloop-about-values,
+.brightloop-about-team,
+.brightloop-services-catalog,
+.brightloop-service-catalog,
+.brightloop-service-process,
+.brightloop-service-paths,
+.brightloop-project-standards,
+.brightloop-service-final-cta,
+.brightloop-service-detail,
+.project-page-wrapper,
+.blog-area,
+.blog-details-page,
+.project-details-page,
+.service-details-page,
+.team-page-wrapper,
+.team-member-page {
+    padding-top: 48px !important;
+    padding-bottom: 48px !important;
+}
+
+.brightloop-service-catalog,
+.brightloop-service-paths,
+.brightloop-project-standards,
+.brightloop-service-final-cta {
+    padding-top: 36px !important;
+    padding-bottom: 46px !important;
+}
+
+.brightloop-contact-methods {
+    padding-top: 40px !important;
+    padding-bottom: 40px !important;
+}
+
+.bright-project-showcase {
+    padding-top: 34px !important;
+}
+
+.brightloop-home-services + .brightloop-about-section,
+.brightloop-about-section + .brightloop-work-section,
+.brightloop-work-section + .brightloop-proof-section,
+.brightloop-proof-section + .brightloop-testimonials-section,
+.brightloop-testimonials-section + .brightloop-faq-section,
+.brightloop-faq-section + .brightloop-cta-section,
+.brightloop-contact-hero + .brightloop-contact-methods,
+.brightloop-service-intro + .brightloop-services-catalog,
+.brightloop-services-catalog + .brightloop-service-process,
+.brightloop-about-hero + .brightloop-about-section,
+.brightloop-about-section + .brightloop-about-capabilities,
+.brightloop-about-capabilities + .brightloop-about-values,
+.brightloop-about-values + .brightloop-about-team {
+    margin-top: 0 !important;
+}
+
+.brightloop-about-panel,
+.brightloop-services-shell,
+.brightloop-faq-panel,
+.brightloop-proof-panel {
+    margin-top: 0 !important;
+}
+
+@media (max-width: 767px) {
+    .brightloop-services-page .brightloop-service-intro,
+    .about-us-area.style-1,
+    .project-page-wrapper,
+    .blog-area,
+    .team-page-wrapper,
+    .team-member-page,
+    .service-details-page,
+    .project-details-page,
+    .blog-details-page,
+    .faq-page-wrapper,
+    .contact-form-area,
+    .brightloop-contact-hero {
+        padding-top: 28px !important;
+    }
+
+    .bright-project-hero {
+        padding-top: 32px !important;
+        padding-bottom: 14px !important;
+    }
+
+    .brightloop-hero {
+        padding-top: 32px !important;
+        padding-bottom: 34px !important;
+    }
+
+    .brightloop-about-section,
+    .brightloop-home-services,
+    .brightloop-work-section,
+    .brightloop-faq-section,
+    .brightloop-testimonials-section,
+    .brightloop-proof-section {
+        padding-top: 34px !important;
+        padding-bottom: 34px !important;
+    }
+
+    .brightloop-cta-section,
+    .brightloop-insights-section,
+    .brightloop-team-section,
+    .brightloop-service-map,
+    .brightloop-project-showcase,
+    .brightloop-contact-methods,
+    .brightloop-about-capabilities,
+    .brightloop-about-values,
+    .brightloop-about-team,
+    .brightloop-services-catalog,
+    .brightloop-service-catalog,
+    .brightloop-service-process,
+    .brightloop-service-paths,
+    .brightloop-project-standards,
+    .brightloop-service-final-cta,
+    .brightloop-service-detail,
+    .project-page-wrapper,
+    .blog-area,
+    .blog-details-page,
+    .project-details-page,
+    .service-details-page,
+    .team-page-wrapper,
+    .team-member-page {
+        padding-top: 34px !important;
+        padding-bottom: 34px !important;
+    }
+}
+
+.te-header-menu-area .logo img,
+.header-area .logo img {
+  max-height: 36px !important;
+  width: auto !important;
+}
